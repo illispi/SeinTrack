@@ -14,19 +14,19 @@ importers:
     dependencies:
       '@hono/trpc-server':
         specifier: ^0.4.2
-        version: 0.4.2(@trpc/server@11.32.2(typescript@5.9.3))(hono@4.13.23)
+        version: 0.4.2(@trpc/server@11.36.3(typescript@5.9.3))(hono@4.13.23)
       '@kobalte/core':
-        specifier: ^0.13.14
-        version: 0.13.14(solid-js@1.9.20)
+        specifier: ^0.13.15
+        version: 0.13.15(solid-js@1.9.20)
       '@sentry/node':
-        specifier: ^11.20.0
-        version: 11.20.0
+        specifier: ^11.23.0
+        version: 11.23.0
       '@sentry/solid':
-        specifier: ^11.20.0
-        version: 11.20.0(@solidjs/router@1.0.3(solid-js@1.9.20))(solid-js@1.9.20)
+        specifier: ^11.23.0
+        version: 11.23.0(@solidjs/router@1.0.3(solid-js@1.9.20))(solid-js@1.9.20)
       '@solid-primitives/intersection-observer':
-        specifier: ^2.2.5
-        version: 2.2.5(solid-js@1.9.20)
+        specifier: ^2.2.7
+        version: 2.2.7(solid-js@1.9.20)
       '@solidjs/meta':
         specifier: ^0.29.8
         version: 0.29.8(solid-js@1.9.20)
@@ -34,8 +34,8 @@ importers:
         specifier: ^1.0.3
         version: 1.0.3(solid-js@1.9.20)
       '@solidjs/start':
-        specifier: ^2.2.3
-        version: 2.2.3(@solidjs/router@1.0.3(solid-js@1.9.20))(crossws@0.4.17(srvx@1.0.8))(ocache@0.3.2)(solid-js@1.9.20)(supports-color@7.2.0)(vite@8.4.0(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+        specifier: ^2.2.4
+        version: 2.2.4(@solidjs/router@1.0.3(solid-js@1.9.20))(crossws@0.4.17(srvx@1.0.8))(ocache@0.3.2)(solid-js@1.9.20)(supports-color@7.2.0)(vite@8.4.1(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
       '@tanstack/solid-query':
         specifier: ^5.108.4
         version: 5.108.4(solid-js@1.9.20)
@@ -43,11 +43,11 @@ importers:
         specifier: ^5.108.4
         version: 5.108.4(@tanstack/solid-query@5.108.4(solid-js@1.9.20))(solid-js@1.9.20)
       '@trpc/client':
-        specifier: ^11.32.2
-        version: 11.32.2(@trpc/server@11.32.2(typescript@5.9.3))(typescript@5.9.3)
+        specifier: ^11.36.3
+        version: 11.36.3(@trpc/server@11.36.3(typescript@5.9.3))(typescript@5.9.3)
       '@trpc/server':
-        specifier: ^11.32.2
-        version: 11.32.2(typescript@5.9.3)
+        specifier: ^11.36.3
+        version: 11.36.3(typescript@5.9.3)
       chart.js:
         specifier: ^4.6.2
         version: 4.6.2
@@ -91,8 +91,8 @@ importers:
         specifier: ^2.6.1
         version: 2.6.1
       valibot:
-        specifier: ^1.5.0
-        version: 1.5.0(typescript@5.9.3)
+        specifier: ^1.6.0
+        version: 1.6.0(typescript@5.9.3)
     devDependencies:
       '@biomejs/biome':
         specifier: 1.9.4
@@ -104,8 +104,8 @@ importers:
         specifier: ^8.23.1
         version: 8.23.1
       autoprefixer:
-        specifier: ^10.7.0
-        version: 10.7.0(postcss@8.5.34)
+        specifier: ^10.7.1
+        version: 10.7.1(postcss@8.5.34)
       eslint:
         specifier: ^9.39.5
         version: 9.39.5(jiti@1.21.7)(supports-color@7.2.0)
@@ -140,8 +140,8 @@ importers:
         specifier: ^8.74.0
         version: 8.74.0(eslint@9.39.5(jiti@1.21.7)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
       vite:
-        specifier: ^8.4.0
-        version: 8.4.0(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+        specifier: ^8.4.1
+        version: 8.4.1(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
 
 packages:
 
@@ -553,8 +553,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@kobalte/core@0.13.14':
-    resolution: {integrity: sha512-SBVB1lnvYbYt2x3t7fG0lo5fGLEbHQ6PII3NDPva8vD5e2v53On84ZVQiuIk0XI/55R4GQhden7Yem+R/XR8uQ==}
+  '@kobalte/core@0.13.15':
+    resolution: {integrity: sha512-pkTr1/2vEQQ39KHF+ukpcAwH4zaYEgfBrMftZ4rJ2o1u+b/WSrDlW7gtzM33lOR84jE9VOoh+qHrykqfgQ+HuA==}
     peerDependencies:
       solid-js: ^1.9.8
 
@@ -955,16 +955,16 @@ packages:
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
-  '@sentry/browser-utils@11.20.0':
-    resolution: {integrity: sha512-ALt8CFcORiVF+HnYq5lD6an++DMaCpzIe0PzwbnIbRqLw83JdQOJP1LetYNlXPsGArHxa/QY5CVHqT/24PP7EA==}
+  '@sentry/browser-utils@11.23.0':
+    resolution: {integrity: sha512-fzBYhY8uSjbDPdXB8a2SYHgCLgDZ02/Q3ncBZpBtLMtYvdxGFjRnN7uYKRPo562AVSIoprsFMlCCI/8LwQ7sXw==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/browser@11.20.0':
-    resolution: {integrity: sha512-+1cHZo3HhUKNnCM3f8Tz+rzRPBe9Yb+fMeAUE53PAg3rea6H0H32kUPz4VXibbVyu85w83uny/x4wRl3mcmSxw==}
+  '@sentry/browser@11.23.0':
+    resolution: {integrity: sha512-17XYuWpWDQbgnenhk3Hj/CLw4q4L9BVjHv0YXyc2zp5xFWKu1CShKO4Ox+GBCFsz2d9IKc+9uHzBeQIyWm8jfw==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/bundler-plugins@11.20.0':
-    resolution: {integrity: sha512-bJZ9ngEx9QTst8OlpxMDRLgkLZnUc45/qZ8OwaYfeOL1E2uCtrN6oWKVoUM7307Gm54KYeRoQ1HlZhDxAyi3SQ==}
+  '@sentry/bundler-plugins@11.23.0':
+    resolution: {integrity: sha512-nlEcNMEtHKV22xj+NyRKGqV9TZd0fTpjOPzzjPsRMaCFtFsgajyOHswkp6a9w4GN16EAomggaBPAG4ii9sthxw==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
     peerDependencies:
       rollup: '>=3.2.0'
@@ -975,49 +975,49 @@ packages:
       webpack:
         optional: true
 
-  '@sentry/conventions@0.36.0':
-    resolution: {integrity: sha512-FedIjtJSiTZa3VARAds2ok7Q9Xt2LjrZJ1SeaxMvGhRgMw4V+eOaECGa/JbJWe30tw6yehE1W7T4HmgK5XJRTQ==}
+  '@sentry/conventions@0.37.0':
+    resolution: {integrity: sha512-5bJK79u1g3ATUn9pbv7v5DrBSBjc30Ae9NkjSj6YhR6PlZO80gHyppXnl7O6hsujwuRHhb9hVWIUA1dlkD1YFQ==}
     engines: {node: '>=14'}
 
-  '@sentry/core@11.20.0':
-    resolution: {integrity: sha512-ay0RpDFVsFzaRBeX8mGDygWkaNVoQbepz+pYu7t3aBP/E6+wFsQnP56bQjAonlHfPR/5zvgYCKUphLznnFiY+Q==}
+  '@sentry/core@11.23.0':
+    resolution: {integrity: sha512-P3n6gGJXkTWvymroIVaQjk5O9yMngLONxHT8kn9B2ehgLytgCi1R0wgy2EVVfVnrCSFI9OPkaxX4ZwZYGMrz0w==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/feedback@11.20.0':
-    resolution: {integrity: sha512-EyMxgWWGI8Q4FdXbiY0cpdxlNMmjMX5UXMFJzGT/EvwRyC4dzyd2fugkVeuOcUGFM4PSIMcw21sMadHj8a3RMQ==}
+  '@sentry/feedback@11.23.0':
+    resolution: {integrity: sha512-h/YRy7Rh9naFtm31SRiHPKeBzMC8EAsvkLBCZCPAspr4dnKgppsG4DZ/Ue9Hgq7Nm6b6UiirX8kNCb5s9RGpTw==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/node@11.20.0':
-    resolution: {integrity: sha512-FO4m0skAl/y1QPqH/VZzypnOxGDzNhmMlJL585Aamw9XY1JZwoDiZ0MW85bZ34JyZxZtPFuTsgSRyoaPzvrwog==}
+  '@sentry/node@11.23.0':
+    resolution: {integrity: sha512-cSvaRzExIhbkSM+TARpR+b+ni/zcSHD2lLXYAIH2vGPfQ2nVn18uSJj1qnUwcwgbrmf3iKtV/9QIUuOilkLzbA==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/opentelemetry@11.20.0':
-    resolution: {integrity: sha512-QAQHfuE7w2QrZWjZveyjNEr7I7b0FTujCRcnmXfuQPD8Egnof/HJuGaBdTcYbjp9DhIHUivyg6UILcN30dc0aw==}
+  '@sentry/opentelemetry@11.23.0':
+    resolution: {integrity: sha512-wotPV6ZuxfJsMzxY86o+wrEx2qZgSgFmPhsHcxYG1AsMfMostG0x8aE+iMz46JLF5F1uig6vXffIPnSveZVXpg==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
     peerDependencies:
       '@opentelemetry/api': ^1.9.0
 
-  '@sentry/replay-canvas@11.20.0':
-    resolution: {integrity: sha512-iViVT8oogsPcLf8npmyaqQgsE+xFTHC8YXdosZXUTJWgfcJqTe90x9r6K9bR0Ye3H2I9pHUi8HDorL1dEL4SMA==}
+  '@sentry/replay-canvas@11.23.0':
+    resolution: {integrity: sha512-/ALENldTNCNrqeuRX5hdaJ3Ci+yKC8m9XmqbxDFeW7FZ4yxiBVmhAHnCs0cuQDzZNDf1XDhyNkaVBgNeHPbIAg==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/replay@11.20.0':
-    resolution: {integrity: sha512-jvIFcLrU/ZBnaFz13xoKBJUtBjVrjWhfND5uBKWejTPEqcnVWt0KvjpoPfqNQtHjCH5jnChqiXawplDXAwp/HQ==}
+  '@sentry/replay@11.23.0':
+    resolution: {integrity: sha512-47KlYa22h8H2SDfxW9oZj/pwa3/L1i53bZvZ2oYo1Zl8P7LxtWYJeMfV4JXduZw77aer4vZmOoYtnBnPFJCAuA==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/server-runtime-injection@11.20.0':
-    resolution: {integrity: sha512-xRF1iyxO51BoD+jR3kEPaBj1TtgT4YGsPDSYvP5xU2+6Kf2xSynR0znkwgeLCc9RPVg7iDpRaXKQEl3heYQLIQ==}
+  '@sentry/server-runtime-injection@11.23.0':
+    resolution: {integrity: sha512-O5W0Iz98wXcUfCtT12rKXFVBU2nHEq32zpKLrZOAPPg3L9kU47KEkEdNndHKzcxM+gkBDH6foe0IRcrKpzbw5A==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/server-utils@11.20.0':
-    resolution: {integrity: sha512-dYUlhCv7RbbeaU6XsQIB2Zce8DOqh7O/9+IYgD1cSRERFeQceDo0KTBO8MaGPtRDkoLDf+SgjXhE2JGEVaDzww==}
+  '@sentry/server-utils@11.23.0':
+    resolution: {integrity: sha512-rJBw3FyX8BScljHTkBm759XJPLMGVqsUkC2wEgYt3q6e0ps+/6EZ2JOU4NTyQH3ljPV7nMcawcNEJ8VMUmcFuA==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@sentry/solid@11.20.0':
-    resolution: {integrity: sha512-WgLonrd1jPpk1YLuQdJ7qZkroTFYQeJOQq1e89bG99WmZB9PBAMMDDXcaIVINx8SBwxx6cU1SACoB2qyoq8hIQ==}
+  '@sentry/solid@11.23.0':
+    resolution: {integrity: sha512-8fvVExaovS64PDo300jSAfmDJ0Wq+bPod9+cDlJgkkHrDcetX2yDOVohyWkxpAwp5ukZOBtfM6ECTAIUa2E4mg==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
     peerDependencies:
-      '@sentry/cloudflare': 11.20.0
+      '@sentry/cloudflare': 11.23.0
       '@solidjs/router': '>=0.13.4 <2.0.0-0 || ^2.0.0'
       '@solidjs/web': ^2.0.0
       '@tanstack/solid-router': ^1.132.27
@@ -1068,8 +1068,8 @@ packages:
     peerDependencies:
       solid-js: ^1.6.12
 
-  '@solid-primitives/intersection-observer@2.2.5':
-    resolution: {integrity: sha512-mhlQETWaS4jjVBBmfFUsUSih5eSqVdYD7bDAjwmhxEAy1bydKTiaCn8g3ARQB1jM/92qyxTcOvTCpPoMIOkaPA==}
+  '@solid-primitives/intersection-observer@2.2.7':
+    resolution: {integrity: sha512-EPqWjFbIlw5buF8rhV01e9qkKLWlE03OJ3of/kpIOf7Z81CAZmthqQH9VXFYZxqEcfp/QpdKg+5DgkVauRp/ww==}
     peerDependencies:
       solid-js: ^1.6.12
 
@@ -1133,6 +1133,11 @@ packages:
     peerDependencies:
       solid-js: ^1.6.12
 
+  '@solid-primitives/utils@6.4.3':
+    resolution: {integrity: sha512-pA2KlF4s+tQEFWB403KY7+iRxykvd6GFjzTazgGSV54hi+p+Q52cChe4kU2+z0ietQu67VmHh7xxNmU1NEqUnw==}
+    peerDependencies:
+      solid-js: ^1.6.12
+
   '@solidjs/meta@0.29.8':
     resolution: {integrity: sha512-DkK5odQmnNJ/JlDFPf4rV6RaYN+G6ZtJyyb8jPmKAFT6HpRWnajYq4JaiDm/9UdY4rLKLVv+Q4ilkG1CD4x7mw==}
     peerDependencies:
@@ -1143,8 +1148,8 @@ packages:
     peerDependencies:
       solid-js: ^1.8.6
 
-  '@solidjs/start@2.2.3':
-    resolution: {integrity: sha512-tJvjep/21Zh8629kVPcRYql/pdhiFSFtxdoZr7Yic3SS2t5WosUqiooNj86/AlV3JMf1M3hIztHi+HZbykviEw==}
+  '@solidjs/start@2.2.4':
+    resolution: {integrity: sha512-uLsxXggDyDJ7wxweYDCShW1jznMtlROQPfPTowqog8Uf38Jt7FI7//dEY8/iht5lb49f8d0Pj4kp85n10LMlZQ==}
     engines: {node: '>=24'}
     peerDependencies:
       '@solidjs/router': '>=0.16.0 <2.0.0-0'
@@ -1186,14 +1191,14 @@ packages:
   '@tanstack/virtual-core@3.19.11':
     resolution: {integrity: sha512-/5iHb0RHBvj8Di59FDs4ESNm45jls33aZAi4zccVXZjc/6ZvwQP6nzEYeT6weXjTf9E6/vrp2JhYWRyO+ZP13A==}
 
-  '@trpc/client@11.32.2':
-    resolution: {integrity: sha512-YPpPQ7QBZzAHKIZZzy6XggezCTyo3PQ0CuY3JvV1gk9XFywHIHkypBdIgSfrruDU0wczoK+Tky+0S/1a7EyU0w==}
+  '@trpc/client@11.36.3':
+    resolution: {integrity: sha512-kddSGp67goYu/4LYA2QK7a+laekX8t9a30OOoLyc17Ds9AOKvUt4+c86OvQ02JheSxSLmqv/YLXNM3V4LaBLtA==}
     peerDependencies:
-      '@trpc/server': 11.32.2
+      '@trpc/server': 11.36.3
       typescript: '>=5.7.2'
 
-  '@trpc/server@11.32.2':
-    resolution: {integrity: sha512-4DEsVi9Y0IY9kYaofrUCXOL/B4MYutTTnfSknxi00VEXyANxZZFZYIF+XKpI1Z5zQQoSGAnB9NolF7ghiYM6uQ==}
+  '@trpc/server@11.36.3':
+    resolution: {integrity: sha512-o9BzA+SIImH1q8XGrRyqYBPq+LP46JChsEPqttx21v+fdFsCHhqZuEuQ/yf/GWG9GCCA88CY53ZUyQhVKcsQNQ==}
     peerDependencies:
       '@types/aws-lambda': '*'
       '@types/express': '*'
@@ -1351,8 +1356,8 @@ packages:
   argparse@2.0.1:
     resolution: {integrity: sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==}
 
-  autoprefixer@10.7.0:
-    resolution: {integrity: sha512-M4rWhYFPp8YSAfqLDT/wRN9trfe/Z/aZLPxrLQJUQRTPrChss2T+hmgaV5770J52bLuGOMzt6Hjl8tEb6YWv5Q==}
+  autoprefixer@10.7.1:
+    resolution: {integrity: sha512-31gytPEDUG/d6BMWYKP32EyyLmA0fxcR1sRuLsaOXrxq4qNVFcRLx9SUuWRqqoNzpynlxcyDHvCuOMjnWNJ9mQ==}
     engines: {node: ^10 || ^12 || >=14}
     hasBin: true
     peerDependencies:
@@ -1412,8 +1417,8 @@ packages:
     resolution: {integrity: sha512-QOSvevhslijgYwRx6Rv7zKdMF8lbRmx+uQGx2+vDc+KI/eBnsy9kit5aj23AgGu3pa4t9AgwbnXWqS+iOY+2aA==}
     engines: {node: '>= 6'}
 
-  caniuse-lite@1.0.30001826:
-    resolution: {integrity: sha512-wTB+9tIbLro/BCXwLuNV1meHE4L9dS6dArMDwgYfNBPMYScqClHyGunhkCSDtHhe/69Xl0sHlKgBVZ+fNsYtWA==}
+  caniuse-lite@1.0.30001830:
+    resolution: {integrity: sha512-0TFl6VuW52V0JxUPXnqjNNxZ9I8bAH9to34KYZZBUWe/5yD+YBWda/mBXxlwnLLHm5LSoGyyo2KeuNheSJXywA==}
 
   ccount@2.0.1:
     resolution: {integrity: sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg==}
@@ -2585,8 +2590,8 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
-  valibot@1.5.0:
-    resolution: {integrity: sha512-nil6AkP2TChWL43Z5uJ6GTxX01CUA+g8LWUM+N/rB9NBbkUMaUsi9PUNzlUPgoKASgmx9f7eGOYpJ04/fSa6FQ==}
+  valibot@1.6.0:
+    resolution: {integrity: sha512-r8Cpu38zehdfONp8KbtWDDAFR3S3sklmSm0hAn61yC5WUKJvMr4LTds+c3kQqkjw4bKliHlo29doqZk0mbiTXQ==}
     peerDependencies:
       typescript: '>=5'
     peerDependenciesMeta:
@@ -2609,8 +2614,8 @@ packages:
       '@testing-library/jest-dom':
         optional: true
 
-  vite@8.4.0:
-    resolution: {integrity: sha512-X2nUJg+9cutlz3hzqyO6p+WTwk9H257DjwAEf9EQYUFrQbDItmetadi9gYmb+l7VDy4r3VXLUnmLTwuPmzejDw==}
+  vite@8.4.1:
+    resolution: {integrity: sha512-2bl8n3+GkKBKQQR8CZC+t+3NvjWCBNh9S0Dbfu7hr7+Jjeg71jcZk7uKF6mo8GZXjIws+Nl6jhvAfHUO320VuQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -2995,9 +3000,9 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@hono/trpc-server@0.4.2(@trpc/server@11.32.2(typescript@5.9.3))(hono@4.13.23)':
+  '@hono/trpc-server@0.4.2(@trpc/server@11.36.3(typescript@5.9.3))(hono@4.13.23)':
     dependencies:
-      '@trpc/server': 11.32.2(typescript@5.9.3)
+      '@trpc/server': 11.36.3(typescript@5.9.3)
       hono: 4.13.23
 
   '@humanfs/core@0.19.2':
@@ -3041,7 +3046,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@kobalte/core@0.13.14(solid-js@1.9.20)':
+  '@kobalte/core@0.13.15(solid-js@1.9.20)':
     dependencies:
       '@floating-ui/dom': 1.8.0
       '@internationalized/number': 3.6.9
@@ -3267,86 +3272,86 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.1': {}
 
-  '@sentry/browser-utils@11.20.0':
+  '@sentry/browser-utils@11.23.0':
     dependencies:
-      '@sentry/conventions': 0.36.0
-      '@sentry/core': 11.20.0
+      '@sentry/conventions': 0.37.0
+      '@sentry/core': 11.23.0
       web-vitals: 6.2.3
 
-  '@sentry/browser@11.20.0':
+  '@sentry/browser@11.23.0':
     dependencies:
-      '@sentry/browser-utils': 11.20.0
-      '@sentry/conventions': 0.36.0
-      '@sentry/core': 11.20.0
-      '@sentry/feedback': 11.20.0
-      '@sentry/replay': 11.20.0
-      '@sentry/replay-canvas': 11.20.0
+      '@sentry/browser-utils': 11.23.0
+      '@sentry/conventions': 0.37.0
+      '@sentry/core': 11.23.0
+      '@sentry/feedback': 11.23.0
+      '@sentry/replay': 11.23.0
+      '@sentry/replay-canvas': 11.23.0
 
-  '@sentry/bundler-plugins@11.20.0':
+  '@sentry/bundler-plugins@11.23.0':
     dependencies:
-      '@sentry/core': 11.20.0
+      '@sentry/core': 11.23.0
       dotenv: 17.4.2
       glob: 14.0.6
       magic-string: 1.4.5
       oxc-parser: 0.152.0
       sentry: 0.50.0
 
-  '@sentry/conventions@0.36.0': {}
+  '@sentry/conventions@0.37.0': {}
 
-  '@sentry/core@11.20.0':
+  '@sentry/core@11.23.0':
     dependencies:
-      '@sentry/conventions': 0.36.0
+      '@sentry/conventions': 0.37.0
 
-  '@sentry/feedback@11.20.0':
+  '@sentry/feedback@11.23.0':
     dependencies:
-      '@sentry/core': 11.20.0
+      '@sentry/core': 11.23.0
 
-  '@sentry/node@11.20.0':
+  '@sentry/node@11.23.0':
     dependencies:
       '@opentelemetry/api': 1.10.0
-      '@sentry/bundler-plugins': 11.20.0
-      '@sentry/conventions': 0.36.0
-      '@sentry/core': 11.20.0
-      '@sentry/opentelemetry': 11.20.0(@opentelemetry/api@1.10.0)
-      '@sentry/server-runtime-injection': 11.20.0
-      '@sentry/server-utils': 11.20.0
+      '@sentry/bundler-plugins': 11.23.0
+      '@sentry/conventions': 0.37.0
+      '@sentry/core': 11.23.0
+      '@sentry/opentelemetry': 11.23.0(@opentelemetry/api@1.10.0)
+      '@sentry/server-runtime-injection': 11.23.0
+      '@sentry/server-utils': 11.23.0
     transitivePeerDependencies:
       - rollup
       - webpack
 
-  '@sentry/opentelemetry@11.20.0(@opentelemetry/api@1.10.0)':
+  '@sentry/opentelemetry@11.23.0(@opentelemetry/api@1.10.0)':
     dependencies:
       '@opentelemetry/api': 1.10.0
-      '@sentry/conventions': 0.36.0
-      '@sentry/core': 11.20.0
+      '@sentry/conventions': 0.37.0
+      '@sentry/core': 11.23.0
 
-  '@sentry/replay-canvas@11.20.0':
+  '@sentry/replay-canvas@11.23.0':
     dependencies:
-      '@sentry/core': 11.20.0
-      '@sentry/replay': 11.20.0
+      '@sentry/core': 11.23.0
+      '@sentry/replay': 11.23.0
 
-  '@sentry/replay@11.20.0':
+  '@sentry/replay@11.23.0':
     dependencies:
-      '@sentry/browser-utils': 11.20.0
-      '@sentry/core': 11.20.0
+      '@sentry/browser-utils': 11.23.0
+      '@sentry/core': 11.23.0
 
-  '@sentry/server-runtime-injection@11.20.0':
+  '@sentry/server-runtime-injection@11.23.0':
     dependencies:
-      '@sentry/core': 11.20.0
-      '@sentry/server-utils': 11.20.0
+      '@sentry/core': 11.23.0
+      '@sentry/server-utils': 11.23.0
 
-  '@sentry/server-utils@11.20.0':
+  '@sentry/server-utils@11.23.0':
     dependencies:
       '@opentelemetry/api': 1.10.0
-      '@sentry/conventions': 0.36.0
-      '@sentry/core': 11.20.0
+      '@sentry/conventions': 0.37.0
+      '@sentry/core': 11.23.0
 
-  '@sentry/solid@11.20.0(@solidjs/router@1.0.3(solid-js@1.9.20))(solid-js@1.9.20)':
+  '@sentry/solid@11.23.0(@solidjs/router@1.0.3(solid-js@1.9.20))(solid-js@1.9.20)':
     dependencies:
-      '@sentry/browser': 11.20.0
-      '@sentry/conventions': 0.36.0
-      '@sentry/core': 11.20.0
-      '@sentry/node': 11.20.0
+      '@sentry/browser': 11.23.0
+      '@sentry/conventions': 0.37.0
+      '@sentry/core': 11.23.0
+      '@sentry/node': 11.23.0
       solid-js: 1.9.20
     optionalDependencies:
       '@solidjs/router': 1.0.3(solid-js@1.9.20)
@@ -3399,9 +3404,9 @@ snapshots:
       '@solid-primitives/utils': 6.4.1(solid-js@1.9.20)
       solid-js: 1.9.20
 
-  '@solid-primitives/intersection-observer@2.2.5(solid-js@1.9.20)':
+  '@solid-primitives/intersection-observer@2.2.7(solid-js@1.9.20)':
     dependencies:
-      '@solid-primitives/utils': 6.4.1(solid-js@1.9.20)
+      '@solid-primitives/utils': 6.4.3(solid-js@1.9.20)
       solid-js: 1.9.20
 
   '@solid-primitives/keyed@1.5.3(solid-js@1.9.20)':
@@ -3467,6 +3472,10 @@ snapshots:
     dependencies:
       solid-js: 1.9.20
 
+  '@solid-primitives/utils@6.4.3(solid-js@1.9.20)':
+    dependencies:
+      solid-js: 1.9.20
+
   '@solidjs/meta@0.29.8(solid-js@1.9.20)':
     dependencies:
       solid-js: 1.9.20
@@ -3475,7 +3484,7 @@ snapshots:
     dependencies:
       solid-js: 1.9.20
 
-  '@solidjs/start@2.2.3(@solidjs/router@1.0.3(solid-js@1.9.20))(crossws@0.4.17(srvx@1.0.8))(ocache@0.3.2)(solid-js@1.9.20)(supports-color@7.2.0)(vite@8.4.0(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
+  '@solidjs/start@2.2.4(@solidjs/router@1.0.3(solid-js@1.9.20))(crossws@0.4.17(srvx@1.0.8))(ocache@0.3.2)(solid-js@1.9.20)(supports-color@7.2.0)(vite@8.4.1(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))':
     dependencies:
       '@babel/core': 7.29.13(supports-color@7.2.0)
       '@babel/traverse': 7.29.14(supports-color@7.2.0)
@@ -3501,8 +3510,8 @@ snapshots:
       solid-js: 1.9.20
       srvx: 0.12.8
       terracotta: 1.3.2(solid-js@1.9.20)
-      vite: 8.4.0(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
-      vite-plugin-solid: 2.11.16(solid-js@1.9.20)(supports-color@7.2.0)(vite@8.4.0(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+      vite: 8.4.1(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vite-plugin-solid: 2.11.16(solid-js@1.9.20)(supports-color@7.2.0)(vite@8.4.1(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
     optionalDependencies:
       '@solidjs/router': 1.0.3(solid-js@1.9.20)
     transitivePeerDependencies:
@@ -3521,7 +3530,7 @@ snapshots:
 
   '@tanstack/query-devtools@5.108.4':
     dependencies:
-      '@kobalte/core': 0.13.14(solid-js@1.9.20)
+      '@kobalte/core': 0.13.15(solid-js@1.9.20)
       '@solid-primitives/keyed': 1.5.3(solid-js@1.9.20)
       '@solid-primitives/resize-observer': 2.2.0(solid-js@1.9.20)
       '@solid-primitives/storage': 1.3.11(solid-js@1.9.20)
@@ -3550,12 +3559,12 @@ snapshots:
 
   '@tanstack/virtual-core@3.19.11': {}
 
-  '@trpc/client@11.32.2(@trpc/server@11.32.2(typescript@5.9.3))(typescript@5.9.3)':
+  '@trpc/client@11.36.3(@trpc/server@11.36.3(typescript@5.9.3))(typescript@5.9.3)':
     dependencies:
-      '@trpc/server': 11.32.2(typescript@5.9.3)
+      '@trpc/server': 11.36.3(typescript@5.9.3)
       typescript: 5.9.3
 
-  '@trpc/server@11.32.2(typescript@5.9.3)':
+  '@trpc/server@11.36.3(typescript@5.9.3)':
     dependencies:
       typescript: 5.9.3
 
@@ -3740,10 +3749,10 @@ snapshots:
 
   argparse@2.0.1: {}
 
-  autoprefixer@10.7.0(postcss@8.5.34):
+  autoprefixer@10.7.1(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.6
-      caniuse-lite: 1.0.30001826
+      caniuse-lite: 1.0.30001830
       fraction.js: 5.3.4
       picocolors: 1.1.1
       postcss: 8.5.34
@@ -3789,7 +3798,7 @@ snapshots:
   browserslist@4.29.6:
     dependencies:
       baseline-browser-mapping: 2.11.38
-      caniuse-lite: 1.0.30001826
+      caniuse-lite: 1.0.30001830
       electron-to-chromium: 1.5.489
       node-releases: 2.0.65
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
@@ -3798,7 +3807,7 @@ snapshots:
 
   camelcase-css@2.0.1: {}
 
-  caniuse-lite@1.0.30001826: {}
+  caniuse-lite@1.0.30001830: {}
 
   ccount@2.0.1: {}
 
@@ -4948,7 +4957,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  valibot@1.5.0(typescript@5.9.3):
+  valibot@1.6.0(typescript@5.9.3):
     optionalDependencies:
       typescript: 5.9.3
 
@@ -4962,7 +4971,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.4
 
-  vite-plugin-solid@2.11.16(solid-js@1.9.20)(supports-color@7.2.0)(vite@8.4.0(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)):
+  vite-plugin-solid@2.11.16(solid-js@1.9.20)(supports-color@7.2.0)(vite@8.4.1(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)):
     dependencies:
       '@babel/core': 7.29.13(supports-color@7.2.0)
       '@types/babel__core': 7.20.5
@@ -4970,12 +4979,12 @@ snapshots:
       merge-anything: 5.1.7
       solid-js: 1.9.20
       solid-refresh: 0.6.3(solid-js@1.9.20)(supports-color@7.2.0)
-      vite: 8.4.0(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
-      vitefu: 1.1.4(vite@8.4.0(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
+      vite: 8.4.1(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vitefu: 1.1.4(vite@8.4.1(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15))
     transitivePeerDependencies:
       - supports-color
 
-  vite@8.4.0(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15):
+  vite@8.4.1(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -4990,9 +4999,9 @@ snapshots:
       napi-windows-process-start-time: 0.1.0
       tsx: 4.23.15
 
-  vitefu@1.1.4(vite@8.4.0(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)):
+  vitefu@1.1.4(vite@8.4.1(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)):
     optionalDependencies:
-      vite: 8.4.0(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
+      vite: 8.4.1(@types/node@24.19.2)(esbuild@0.28.2)(jiti@1.21.7)(tsx@4.23.15)
 
   web-vitals@6.2.3: {}
 

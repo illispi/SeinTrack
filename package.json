@@ -17,17 +17,17 @@
 	},
 	"dependencies": {
 		"@hono/trpc-server": "^0.4.2",
-		"@kobalte/core": "^0.13.14",
-		"@sentry/node": "^11.20.0",
-		"@sentry/solid": "^11.20.0",
-		"@solid-primitives/intersection-observer": "^2.2.5",
+		"@kobalte/core": "^0.13.15",
+		"@sentry/node": "^11.23.0",
+		"@sentry/solid": "^11.23.0",
+		"@solid-primitives/intersection-observer": "^2.2.7",
 		"@solidjs/meta": "^0.29.8",
 		"@solidjs/router": "^1.0.3",
-		"@solidjs/start": "^2.2.3",
+		"@solidjs/start": "^2.2.4",
 		"@tanstack/solid-query": "^5.108.4",
 		"@tanstack/solid-query-devtools": "^5.108.4",
-		"@trpc/client": "^11.32.2",
-		"@trpc/server": "^11.32.2",
+		"@trpc/client": "^11.36.3",
+		"@trpc/server": "^11.36.3",
 		"chart.js": "^4.6.2",
 		"chartjs-plugin-datalabels": "^2.2.0",
 		"class-variance-authority": "^0.7.1",
@@ -42,7 +42,7 @@
 		"solid-transition-group": "^0.3.0",
 		"superjson": "^2.2.7",
 		"tailwind-merge": "^2.6.1",
-		"valibot": "^1.5.0"
+		"valibot": "^1.6.0"
 	},
 	"engines": {
 		"node": ">=24"
@@ -51,7 +51,7 @@
 		"@biomejs/biome": "1.9.4",
 		"@types/node": "^24.19.2",
 		"@types/pg": "^8.23.1",
-		"autoprefixer": "^10.7.0",
+		"autoprefixer": "^10.7.1",
 		"eslint": "^9.39.5",
 		"eslint-plugin-readable-tailwind": "^1.9.1",
 		"eslint-plugin-tailwindcss": "^3.18.3",
@@ -63,6 +63,6 @@
 		"tsx": "^4.23.15",
 		"typescript": "^5.9.3",
 		"typescript-eslint": "^8.74.0",
-		"vite": "^8.4.0"
+		"vite": "^8.4.1"
 	}
 }
