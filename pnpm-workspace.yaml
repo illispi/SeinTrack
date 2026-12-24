@@ -9,3 +9,7 @@ minimumReleaseAge: 1440
 overrides:
   seroval: ^1.6.8
   seroval-plugins: ^1.6.8
+  # Solid 1's JSX compiler still asks for parse5 ^7, and only 8.1.1+ is patched.
+  # v8 is ESM-only; the compiler's require() of it works on Node >=22.12.
+  # Drop this once babel-plugin-jsx-dom-expressions ships parse5 8 itself.
+  babel-plugin-jsx-dom-expressions>parse5: ^8.1.1
