@@ -711,7 +711,7 @@ export default function Home() {
 																"All",
 																"none",
 																//TODO filter inactive, but include tagSelect
-																...tags.data?.map((e) => e.tag),
+																...(tags.data?.map((e) => e.tag) ?? []),
 															]}
 															placeholder="Tag"
 															itemComponent={(props) => (
@@ -750,7 +750,7 @@ export default function Home() {
 															}}
 															options={[
 																"All",
-																...tagGroups.data?.map((e) => e.tagGroup),
+																...(tagGroups.data?.map((e) => e.tagGroup) ?? []),
 															]}
 															placeholder="Tag group"
 															itemComponent={(props) => (
