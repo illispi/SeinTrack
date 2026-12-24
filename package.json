@@ -41,7 +41,7 @@
 		"solid-js": "^1.9.21",
 		"solid-transition-group": "^0.3.0",
 		"superjson": "^2.2.7",
-		"tailwind-merge": "^2.6.2",
+		"tailwind-merge": "^3.7.3",
 		"valibot": "^1.6.0"
 	},
 	"engines": {
